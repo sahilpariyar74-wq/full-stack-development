@@ -1,0 +1,361 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #141E30, #243B55);
+    color: #f4f4f4;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+    backdrop-filter: blur(8px);
+}
+.navbar-brand {
+    font-weight: 800;
+    color: #fff !important;
+}
+.nav-link {
+    color: #ddd !important;
+    transition: 0.3s ease;
+}
+.nav-link:hover {
+    color: #ffbc00 !important;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #1CB5E0, #000851);
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+}
+header h1 {
+    font-weight: 800;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+header p {
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+/* SECTIONS & CARDS */
+section {
+    padding: 50px 15px;
+    flex: 1;
+}
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 20px;
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.1);
+    color: white;
+}
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+/* BUTTONS */
+.btn-primary {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    border: none;
+    transition: 0.3s;
+}
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(0, 0, 0, 0.4);
+    color: #bbb;
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* CODE BLOCKS */
+pre {
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+code {
+    color: #FFD700;
+}
+
+/* Additional styles for topic-specific pages */
+.bg-gradient-primary { background: linear-gradient(135deg, #1CB5E0, #000851); }
+.bg-gradient-html { background: linear-gradient(135deg, #E44D26, #F16529); }
+.bg-gradient-css { background: linear-gradient(135deg, #1572B6, #33A9DC); }
+.bg-gradient-bootstrap { background: linear-gradient(135deg, #7952B3, #61428F); }
+.bg-gradient-javascript { background: linear-gradient(135deg, #F7DF1E, #D4AF37); }
+
+/* Content cards */
+.content-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Sidebar cards */
+.sidebar-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Tech cards */
+.tech-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.tech-card.frontend {
+    border-left: 4px solid #1CB5E0;
+}
+
+.tech-card.backend {
+    border-left: 4px solid #FF6B6B;
+}
+
+/* Skill tags */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.skill-tag {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Element cards */
+.element-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Semantic tags */
+.semantic-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.semantic-tag {
+    background: rgba(255, 255, 255, 0.2);
+    color: #FFD700;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-family: monospace;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Selector cards */
+.selector-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Box model demo */
+.box-model-demo {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 30px;
+    margin: 20px 0;
+}
+
+.box-model-content {
+    position: relative;
+    text-align: center;
+}
+
+.box-model-content > div {
+    padding: 20px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.box-model-content .content {
+    background: #FF6B6B;
+    color: white;
+    font-weight: bold;
+}
+
+.box-model-content .padding {
+    background: #4ECDC4;
+    color: white;
+}
+
+.box-model-content .border {
+    background: #45B7D1;
+    color: white;
+}
+
+.box-model-content .margin {
+    background: #96CEB4;
+    color: white;
+}
+
+/* Responsive cards */
+.responsive-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px 0;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Color examples */
+.color-examples {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.color-item {
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Feature cards */
+.feature-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.feature-card i {
+    font-size: 2rem;
+    color: #FFD700;
+    margin-bottom: 15px;
+}
+
+/* Grid demo */
+.grid-demo {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.grid-item {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 5px 0;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Components demo */
+.components-demo {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Utilities demo */
+.utilities-demo {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.utility-example {
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Concept cards */
+.concept-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* DOM example */
+.dom-example {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Event example */
+.event-example {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Fixed navbar adjustment for content */
+.navbar.fixed-top + header {
+    margin-top: 56px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .skills-grid,
+    .semantic-grid {
+        justify-content: center;
+    }
+    
+    .color-examples {
+        flex-direction: column;
+    }
+}
